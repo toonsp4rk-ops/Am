@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Контакты</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:
+        radial-gradient(circle at top left, #00c6ff55, transparent 40%),
+        radial-gradient(circle at bottom right, #7f00ff55, transparent 40%),
+        linear-gradient(135deg, #0f172a, #1e293b, #111827);
+}
+
+/* Светящиеся круги */
+body::before,
+body::after{
+    content:"";
+    position:absolute;
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    filter:blur(100px);
+    z-index:-1;
+}
+
+body::before{
+    background:#00c6ff;
+    top:-100px;
+    left:-100px;
+}
+
+body::after{
+    background:#7f00ff;
+    bottom:-100px;
+    right:-100px;
+}
+
+.social-buttons{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.social-btn{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:16px 26px;
+    border-radius:18px;
+    text-decoration:none;
+    color:#fff;
+    font-size:17px;
+    font-weight:600;
+    backdrop-filter:blur(20px);
+    background:rgba(255,255,255,0.1);
+    border:1px solid rgba(255,255,255,0.2);
+    box-shadow:0 8px 32px rgba(0,0,0,0.3);
+    transition:0.3s;
+}
+
+.social-btn:hover{
+    transform:translateY(-5px) scale(1.05);
+    box-shadow:0 15px 40px rgba(0,0,0,0.5);
+}
+
+.telegram i{
+    color:#2AABEE;
+    font-size:22px;
+}
+
+.whatsapp i{
+    color:#25D366;
+    font-size:22px;
+}
+</style>
+</head>
+<body>
+
+<div class="social-buttons">
+    <a href="https://t.me/Trader_Press" target="_blank" class="social-btn telegram">
+        <i class="fa-brands fa-telegram"></i>
+        Написать в Telegram
+    </a>
+
+    <a href="https://wa.me/995596103323" target="_blank" class="social-btn whatsapp">
+        <i class="fa-brands fa-whatsapp"></i>
+        Написать в WhatsApp
+    </a>
+</div>
+
+</body>
+</html>
